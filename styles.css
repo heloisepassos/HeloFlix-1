@@ -1,0 +1,104 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: white;
+    background-color: #0e0e0e;
+    font-family: "Chakra Petch", sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1e1e1e;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #2a7ae4;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #2a7ae4;
+}
+
+.chamada {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #2a7ae4, #8e44ad);
+}
+
+.chamada-texto {
+    max-width: 400px;
+    margin-right: 40px;
+    color: white;
+}
+
+.chamada-texto h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.chamada-texto .hashtag {
+    font-size: 18px;
+    color: #ddd;
+}
+
+.video-destaque iframe {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.categoria {
+    padding: 40px 20px;
+}
+
+.categoria h2 {
+    color: #2a7ae4;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding-bottom: 10px;
+}
+
+.categoria-videos img {
+    height: 200px;
+    opacity: 0.6;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.categoria-videos img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+    border: 3px solid #2ecc71;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e1e1e;
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 50px;
+}
+
+/* Scrollbar personalizada */
+.categoria-videos::-webkit-scrollbar {
+    height: 8px;
+}
+.categoria-videos::-webkit-scrollbar-thumb {
+    background-color: #2a7ae4;
+    border-radius: 4px;
+}
